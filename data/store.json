@@ -1,0 +1,29 @@
+{
+  "session": {"customer": "demo", "seat": "45", "member": true, "latest": "T1001",
+              "previous": {"customer": "demo", "seat": "32", "start": "2026-12-01T18:00", "end": "2026-12-01T18:43"}},
+  "seats": {
+    "45": {"game": "롤", "available": true},
+    "32": {"game": null, "available": false}
+  },
+  "games": {
+    "리그 오브 레전드": ["롤", "lol", "리그오브레전드"],
+    "발로란트": ["발로", "valorant"],
+    "오버워치": ["옵치", "오버워치2"],
+    "배틀그라운드": ["배그", "pubg"],
+    "메이플스토리": ["메이플"]
+  },
+  "ordinary": ["유튜브", "웹서핑", "메모장"],
+  "faults": [
+    {"id": "F1", "seat": "32", "start": "2026-12-01T18:30", "end": "2026-12-01T18:45", "confirmed": true}
+  ],
+  "payments": {
+    "T1001": {"payer": "demo", "type": "normal", "status": "paid", "used": 0},
+    "T1002": {"payer": "demo", "type": "normal", "status": "paid", "used": 12},
+    "T1003": {"payer": "demo", "type": "wrong", "status": "paid", "used": 0},
+    "T1004": {"payer": "demo", "type": "duplicate", "status": "verified", "used": 0, "original": "T1002"},
+    "T1005": {"payer": "demo", "type": "error", "status": "verified", "used": 0},
+    "T1006": {"payer": "demo", "type": "wrong", "status": "paid", "used": 3},
+    "T1007": {"payer": "demo", "type": "error", "status": "pending", "used": 0},
+    "T2001": {"payer": "other", "type": "normal", "status": "paid", "used": 0}
+  }
+}
